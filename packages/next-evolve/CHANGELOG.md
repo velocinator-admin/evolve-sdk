@@ -1,5 +1,11 @@
 # next-evolve
 
+## 0.9.1
+
+### Patch Changes
+
+- Docs and npm metadata: drop the "Alpha" label, trial is open, copy pass on README and docs.
+
 ## 0.9.0
 
 ### Minor Changes
